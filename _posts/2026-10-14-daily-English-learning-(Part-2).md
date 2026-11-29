@@ -1065,6 +1065,83 @@ learned from [ChatGPT](https://chatgpt.com/) in Singapore.
  [Verb] if someone or something that they have done `is savaged` by another person, that person criticizes them severely. 激烈批评;猛烈抨击<br/>
  savage age: 野蛮时代 savage customs: 野蛮习俗 a savage lion: 凶猛的狮子 a savage jungle: 莽丛 savage criterion: 萨维奇准则<br/>
  (Savage) 萨维奇 (人名)
+- rebate: [N-Count] a `rebate` is an amount of money which is paid to you when you have paid more tax, rent, or rates than you needed to. 退款; (税金、租金等的)退还部分 [also + on]<br/>
+ tax rebate: 退税;税收回扣 export tax rebate: 出口退税 premium rebate: 保险费回扣 export rebate: 出口退税 export rebate rate: 出口退税率 immediate rebate: 直接回扣;立即回扣 export tax rebate system: 出口退税机制
+- grab: [Verb] if you `grab` something, you take it or pick it up suddenly and roughly. 抓住;攫取 [v n + by]<br/>
+ [Verb] if you `grab at` something, you try to grab it. (试图)抓住,夺取<br/>
+ [Verb] if you `grab` someone who is walking past, you succeed in getting their attention. 引起...的注意;吸引 [informal]<br/>
+ [Verb] if you `grab` someone's attention, you do something in order to make them notice you. 吸引(某人的注意)<br/>
+ [Verb] if you `grab` something such as food, drink, or sleep, you manage to get some quickly. (匆忙地)拿,取;抓紧(吃、睡等) [informal]<br/>
+ [Verb] if you `grab` something such as a chance or opportunity, or `grab at` it, you take advantage of it eagerly. 抓住(机会等)<br/>
+ [N-Count] a `grab for` something such as power or fame is an attempt to gain it. 攫取;争取;赚取 [usually singular]<br/>
+ [Phrase] if something is `up for grabs`, it is available to anyone who is interested. 供人竞购的;供争夺的 [informal]<br/>
+ grab a bite: 随便吃几口垫垫肚子;吃点东西(非正式语);随便吃几口 grab power up: 拾取道具 grab crane: 抓斗起重机;抓斗吊车 grab bar: 安全抓杆;扶手杆;安全扶手 up for grabs: 大家有份 grab bucket: 抓斗,挖泥抓斗
+- shadow: [N-Count] a `shadow` is a dark shape on a surface that is made when something stands between a light and the surface. 影子 [+ of]<br/>
+ [N-Uncounted] `shadow` is darkness in a place caused by something preventing light from reaching it. 阴影;背光处;阴暗处<br/>
+ [Verb] if something `shadows` a thing or place, it covers it with a shadow. 在...上投下阴影;遮蔽<br/>
+ [Verb] if someone `shadows` you, they follow you very closely wherever you go. 跟踪;尾随;盯梢<br/>
+ [Adjective] a British member of Parliament who is a member of the `shadow` cabinet or who is a `shadow` cabinet minister belongs to the main opposition party and takes a special interest in matters which are the responsibility of a particular government minister. (英国在野党的)影子内阁的<br/>
+ [Phrase] if you say that something is true `without a shadow of a doubt` or `without a shadow of doubt`, you are emphasizing that there is no doubt at all that it is true. 毫无疑问;千真万确 [emphasis]<br/>
+ [Phrase] if you live `in the shadow of` someone or `in` their `shadow`, their achievements and abilities are so great that you are not noticed or valued. 在...的阴影之下;在...的光环下(显得逊色)<br/>
+ [Phrase] if you say that someone is `a shadow of` their `former self`, you mean that they are much less strong or capable than they used to be. 大不如从前;不及当年<br/>
+ eye shadow: 眼影;眼影刷;眼影膏 drop shadow: 投影;阴影;下落的阴影;产生阴影 shadow play: 皮影戏;影子游戏;影子戏;光影游戏 shadow price: 影子价格;推算价格;尾随价;假定价格 in the shadow of: 在...附近 in the shadow: 在阴暗处
+- panther: [N-Count] a `panther` is a large wild animal that belongs to the cat family. panthers are usually black. 豹;黑豹<br/>
+ black panther: 黑豹<br/>
+ (Panther) 潘瑟 (人名)<br/>
+ ![panther_23745889.jpg](/assets/tw/panther_23745889.jpg)
+- bully: [N-Count] a `bully` is someone who uses their strength or power to hurt or frighten other people. 恃强凌弱者;恶霸<br/>
+ [Verb] if someone `bullies` you, they use their strength or power to hurt or frighten you. 欺负;恐吓;欺凌<br/>
+ [Verb] if someone `bullies` you `into` something, they make you do it by using force or threats. 迫使;胁迫<br/>
+ the school bully: 校园霸凌;校园恶霸 bully beef: 罐头牛肉;咸牛肉 bully for someone: <口语>妙极了,好极了(用来表示嘲笑、羡慕等)
+- loaded: [Adjective] a `loaded` question or word has more meaning or purpose than it appears to have, because the person who uses it hopes it will cause people to respond in a particular way. (问题或词语)哄骗性的,意味深长的,另有所指的<br/>
+ [Adjective] if something is `loaded with` a particular characteristic, it has that characteristic to a very great degree. (特点)浓烈的,深厚的,丰富的<br/>
+ [Adjective] if you say that something is `loaded in favour of` someone, you mean it works unfairly to their advantage. if you say it is `loaded against` them, you mean it works unfairly to their disadvantage. (不公平地)有...倾向的,有...偏向的,倒向...的 [disapproval]<br/>
+ loaded question: 既定观点问题;含沙射影的问题 sound loaded: 唱片名 tax-loaded: 负担税收;含征税成分 loaded on deck: 装于甲板上;甲板上装载 loaded plate: 承压板;承载板;加载钢板;承力板 loaded to full capacity: 满载 delay-loaded: 延迟加载;延迟载入 fully loaded: 满载 spring loaded: 受载弹簧;弹簧加压的
+- concourse: [N-Count] a `concourse` is a wide hall in a public building, for example a hotel, airport, or station. (酒店、机场、车站等内的)大厅<br/>
+ [N-Count] a `concourse` is a large group of people gathered together. 一大群人 [formal]<br/>
+ station concourse: 车站大堂 ferry concourse: 渡轮码头广场;渡轮码头大堂 grand concourse: 大广场 passenger concourse: 旅客通道 the music concourse area: 音乐广场区
+- sprint: [N-Sing] `the sprint` is a short, fast running race. 短跑<br/>
+ [N-Count] a `sprint` is a short race in which the competitors run, drive, ride, or swim very fast. 短程竞速赛<br/>
+ [N-Sing] `a sprint` is a fast run that someone does, either at the end of a race or because they are in a hurry. 冲刺;快跑<br/>
+ [Verb] if you `sprint`, you run or ride as fast as you can over a short distance. 全速奔跑; (短距离)冲刺<br/>
+ sprint period: 冲刺期 all-out sprint: 全力冲刺 ability to sprint: 冲刺能力;冲刺本领 acceleration sprint: 加速跑 men sprint: 越野滑雪男子短距离 sprint corp: 斯普林特公司<br/>
+ (Sprint) 史鄱林特 (人名)
+- blush: [Verb] when you `blush`, your face becomes redder than usual because you are ashamed or embarrassed. (由于羞愧或难为情而)脸红,涨红了脸<br/>
+ [Phrase] if you `spare` someone's `blushes` or `save` someone's `blushes`, you avoid doing or saying something that will embarrass them. 不让...尴尬;避免使...难为情<br/>
+ at first blush: 乍看;一瞥;一看;猛一看 blush brush: 胭脂扫;胭脂刷;腮红刷 blush gold: 腮红金;胭脂金 dome blush brush: 腮红刷;散粉刷 blush pink: 浅粉色;粉红色;深粉红色;浅粉红 creme blush: 自然色;天然色<br/>
+ (Blush) 布拉什 (人名)
+- Assam: [N] a state in northeastern India. 阿萨姆邦(印度🇮🇳东北部的邦)<br/>
+ Assam milk tea: 阿萨姆奶茶 Assam state: 阿萨姆邦 Assam black tea: 阿萨姆红茶(一种产自印度阿萨姆邦的红茶)
+- realm: [N-Count] you can use `realm` to refer to any area of activity, interest, or thought. (活动、兴趣或思想的)领域,范围 [formal] (+ of)<br/>
+ [N-Count] a `realm` is a country that has a king or queen. 王国 [formal] (usually singular)<br/>
+ [Phrase] if you say that something is not beyond `the realms of possibility`, you mean that it is possible. 可能的范围<br/>
+ commonwealth realm: 英联邦王国 desire realm: 欲界 another realm: 世外桃源;仙境;另一世界;另一王国 nightmare realm: 梦魇之界;噩梦国度 in the realm of: 在...领域里 realm of chaos: 魔域;混乱的国土;混沌领域
+- pickle: [N-Plural] `pickles` are vegetables or fruit, sometimes cut into pieces, which have been kept in vinegar or salt water for a long time so that they have a strong, sharp taste. 泡菜;腌菜<br/>
+ [N-Mass] `pickle` is a cold spicy sauce with pieces of vegetables and fruit in it. 菜酱<br/>
+ [Verb] when you `pickle` food, you keep it in vinegar or salt water so that it does not go bad and it develops a strong, sharp taste. (以醋或盐水)泡制,腌制,腌渍<br/>
+ [N-Sing] if you are `in a pickle`, you are in a difficult and awkward situation. 困境;逆境;窘境 [informal]<br/>
+ a pickle pot: 泡菜坛子 acid pickle: 废酸液;酸洗液 pickle roll: 黄咸菜卷 in a pickle: 处境困难;处于困境;身处困境<br/>
+ (Pickle) 皮克尔 (人名)
+- elite: [N-Count] you can refer to the most powerful, rich, or talented people within a particular group, place, or society as the `elite`. 精英;杰出人物<br/>
+ [Adjective] `elite` people or organizations are considered to be the best of their kind. 精英的;精锐的;最优秀的<br/>
+ elite education: 精英教育,英才教育 killer elite: 铁血精英;杀手精英 elite team: 精英团队;精英队伍 sniper elite: 狙击精英;精英狙击手
+- yummy: [Adjective] `yummy` food tastes very good. 美味的;可口的 [informal]<br/>
+ yummy food: 美味的食物 yummy box pizza: 美盒比萨 yummy mummy: 性感妈妈;漂亮妈咪;辣妈 yummies: 美味的食物
+- league: [N-Count] a `league` is a group of people, clubs, or countries that have joined together for a particular purpose, or because they share a common interest. 联盟;同盟<br/>
+ [N-Count] a `league` is a group of teams that play the same sport or activity against each other. (体育运动队的)联合会,联赛<br/>
+ [N-Count] you use the word `league` to make comparisons between different people or things, especially in terms of their quality. 级别;档次;水平<br/>
+ [Phrase] if you say that someone is `in league with` another person to do something bad, you mean that they are working together to do that thing. 沆瀣一气;勾结<br/>
+ Justice league: 正义联盟;正义同盟 major league baseball: (美)职业棒球大联盟(MLB) league member: 共青团员 league cup: 英格兰联赛杯 Arab league: 阿拉伯联盟(全称阿拉伯国家联盟 League of Arab States) youth league: 青年团 league match: 联赛<br/>
+  league table: [N-Count] a `league table` is a list that shows how successful an organization such as a sports team or a business is when it is compared to other similar organizations. 名次表;排名表 [mainly British] (+ of)<br/>
+ (League) 利格 (人名)
+- swag: [N-Uncounted] `swag` is stolen goods, or money obtained illegally. 盗窃物;赃款;赃物 [informal, old-fashioned]<br/>
+ [N-Count] a `swag` is a piece of material that is put above a window and hangs down in a decorative way. (挂在窗户上的)窗饰<br/>
+ swag lamp: 吊灯;摇臂灯 swag girl: 有范儿的女孩👩 swag runner: 劫匪快跑 swag cost estimate: 成本预估 Miss Swag: 范儿<br/>
+  swagger: [Verb] if you `swagger`, you walk in a very proud, confident way, holding your body upright and swinging your hips. 趾高气扬地走;大摇大摆地走<br/>
+  swagger bag: 休闲包 swagger strut: 昂首阔步<br/>
+  (Swagger) 史华杰尔 (人名)
+- undergo: [Verb] if you `undergo` something necessary or unpleasant, it happens to you. 经历;接受;遭受;忍受<br/>
+ undergo job-specific training: 岗位培训;经历明确的职业培训 undergo experiences: 经历 undergo great changes: 经历巨变 undergo heart surgery: 做心脏手术 cause to undergo or experience: 使遭受;使经历
 
 #### pill & pillow
 
