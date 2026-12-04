@@ -203,7 +203,7 @@ comments: true
 | 50 Lan                                             | 50嵐     | 四季春青茶 Light Oolong Tea /NT\$40 (L)                                                                                                                                             |
 | [Unique Green](https://www.uniquegreentea.com/)    | UG       | UG奶茶-三窨<sup>\*</sup>十五茉·奶茶<br/>Rich Milk Tea: Fifteen Jasmine<sup>*</sup> Flowers Tea /NT\$75 (L)                                                                          |
 | [DaYungs](https://www.dayungs.com/)                | 大苑子   |                                                                                                                                                                                     |
-| [Chun Shui Tang](https://www.chunshuitang.com.tw/) | 春水堂   |                                                                                                                                                                                     |
+| [Chun Shui Tang](https://www.chunshuitang.com.tw/) | 春水堂   | 珍珠奶茶 Bubble Tea /NT\$200 (M)<br/>![ChunShuiTang-menu](https://www.chunshuitang.com.tw/en/upload/location_menu_tag_pic/enL_location_menu_tag_26J31_rchsVZFUMS.jpg)               |
 | [Daming](https://www.damingtea.com.tw/)            | 大茗     | 玉露青茶 Taiwanese Ching Tea /NT\$40 (L)                                                                                                                                            |
 | [UNOCHA](https://unocha.com.tw/)                   | 烏弄原茶 | 手採阿里山金萱 hand picked Alishan Jinxuan tea /NT\$50 (L)                                                                                                                          |
 | [A Nice Holiday](https://www.aniceholiday.com.tw/) | 一沐日   | 油切蕎麥茶（無糖、咖啡因） Buckwheat<sup>\*</sup> Tea (sugar free & caffeine<sup>\*</sup> free) /NT\$40 (L)<br/>輕香烏龍綠 Refreshing Oolong Tea /NT\$45 (L)                        |
@@ -213,8 +213,8 @@ comments: true
 
 > [!TIP]
 > Hello, I'd like a large (L) / medium (M) cup of oolong tea,
-> with normal sugar / less sugar / half sugar / light sugar / no sugar,
-> and normal ice / extra ice / less ice / light ice / no ice / room temperature / warm / hot. Thank you.
+> with regular sugar / less sugar / half sugar / light sugar / no sugar,
+> and regular ice / extra ice / less ice / light ice / no ice / room temperature / warm / hot. Thank you.
 >
 > 你好，我想要一杯大杯（L）/中杯（M）烏龍茶，正常糖/少糖（70%）/半糖（50%）/微糖（25%）/無糖、正常冰/多冰/少冰/微冰/去冰/常溫/溫的/熱的，謝謝。
 >
