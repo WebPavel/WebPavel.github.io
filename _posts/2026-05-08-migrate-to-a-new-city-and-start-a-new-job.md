@@ -19,6 +19,8 @@ Today I learned that in some places, like Beijing, residence permits can be clas
 - General residence permits are assigned to those who live in the city.
 - Work residence permits are assigned to people who have a legal job in the city.
 
+> Alternatively, you could transfer your household<sup>*</sup> registration to the new city, which would involve replacing your national identity card. This would also affect the contribution tier for your monthly social security payments. Think it over carefully before taking action.
+
 ## Housing
 
 Renting a new house provides the foundation for a living experience for a long time to come.
@@ -51,9 +53,9 @@ Are there any banks nearby? (optional)
 
 ## Transport
 
-Is there Metro/MRT(Mass Rapid Transit)/MTR(Mass Transit Railway, only available in Hong Kong) station nearby?
+Is there Metro / MRT (Mass Rapid Transit) / MTR (Mass Transit Railway, only available in Hong Kong) station nearby?
 
-Is the rented house far from the Metro/MRT(Mass Rapid Transit)/MTR(Mass Transit Railway, only available in Hong Kong) station?
+Is the rented house far from the Metro / MRT (Mass Rapid Transit) / MTR (Mass Transit Railway, only available in Hong Kong) station?
 
 Is it close to major public transportation hubs, such as railway stations, highways, expressways?
 
@@ -81,6 +83,12 @@ Find some delicacies near the rented house.
 >   - laundromat: also use launderette and launderette 自助洗衣店，洗衣铺 (a place where people can pay to use machines to wash and dry their clothes)
 >   - hardware: 五金器具 (refers to tools and equipment that are used in the home and garden)
 >   - hippo: hippopotamus, 源自希腊語河馬，English 縮写成 'hippo', a very large African animal with short legs and thick, hairless skin, live in and near rivers.
+>   - household: <font color='green'>N-Count</font> a `household` is all the people in a family or group who live together in a house. 家庭;一家人;同住一幢房子的人<br/>
+>     <font color='green'>N-Singular</font> the `household` is your home and everything that is connected with looking after it. 家;家务<br/>
+>     <font color='orange'>Adjective</font> someone or something that is a `household` name or word is very well known. 家喻户晓的;众人皆知的<br/>
+>     <font color='orange'>Adjective</font> `household` is used in the names of groups of soldiers who have the job of protecting a king or queen and their family. (用于王室警卫队名称中)皇家的 [British]<br/>
+>     household income: 家庭收入;住户收入 household furniture: 家庭家具;家俱 household chores: 家务琐事;家务活;家务劳动;家务 head of a household: 户主;家长 household register: 户口登记簿;户口簿;户口本 annual household income: 家庭年收入 household management service: 家政服务 household goods: 家庭用品 household appliance: 家用电器 household registration: 户口登记
+>     (Household) 豪斯霍尔德 (人名)
 
 ## Clothing
 
