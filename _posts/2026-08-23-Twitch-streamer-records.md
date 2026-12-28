@@ -292,6 +292,12 @@ comments: true
 |--------------------------|--------------------------|---------------------------------|-----------------------------------------------------|
 | Wu Hua elementary school | 五華國民小學（五華國小） | <https://www.whes.ntpc.edu.tw/> | 新北市三重區<br/>Sanchong district, New Taipei city |
 
+### Senior<sup>*</sup> high school
+
+| school                                                      | Chinese                        | website                      | location                   |
+|-------------------------------------------------------------|--------------------------------|------------------------------|----------------------------|
+| Taipei municipal<sup>*</sup> Zhong Zheng senior high school | 臺北市立中正高級中學(中正高中) | <http://www.ccsh.tp.edu.tw/> | 臺北市北投區文林北路 77 號 |
+
 ### University
 
 | university                  | Chinese      | abbr. | website                   | location                                                                                 |
@@ -360,6 +366,53 @@ comments: true
 > - extrovert: [Adj-graded] someone who is `extrovert` is very active, lively, and friendly. 外向的；活泼友好的 [mainly British]<br/>
 >   introvert: [Adj-graded] `Introvert` means the same as `introverted`. 同 introverted<br/>
 >   [N-Count] An `introvert` is a quiet, shy person who finds it difficult to talk to people. 性格内向的人；不爱交际的人
+> - senior: [Adjective] the `senior` people in an organization or profession have the highest and most important jobs.
+>   (在组织或专业领域中)级别高的,资深的<br/>
+>   [Adjective] if someone is `senior to` you in an organization or profession, they have a higher and more important
+>   job than you or they are considered to be superior to you because they have worked there for longer and have more
+>   experience. 职位高于...的;资格比...老的;更资深的<br/>
+>   [N-Plural] your `seniors` are the people who are senior to you. 上级;地位较高者<br/>
+>   [N-Sing] `senior` is used when indicating how much older one person is than another. for example, if someone is
+>   ten years your `senior`, they are ten years older than you. 较年长的人;比...大...岁的人<br/>
+>   [N-Count] `seniors` are students in a high school, university, or college who are the oldest and who have reached
+>   an advanced level in their studies. (中学或大学里的)高年级学生,毕业班学生 [US]<br/>
+>   [Adjective] if you take part in a sport at `senior` level, you take part in competitions with adults and people
+>   who have reached a high degree of achievement in that sport. (比赛)成人的,高水平的<br/>
+>   [N-Count] in sports such as golf and tennis, a `senior` is a professional player who is fairly old and who plays
+>   in special competitions against other older players. (高尔夫、网球等体育运动中的)年长的运动员,资深运动员<br/>
+>   senior lecturer: 高级讲师;资深讲师 senior accountant: 高级会计;高级会计师;资深会计 senior engineer: 高级工程师;资深工程师
+>   senior employee: 高级雇员;资深员工 senior consultant: 高级顾问;专业顾问;高级猎头顾问;资深顾问
+>   senior secretary: 高级秘书;资深秘书 senior captain: 大尉;高级船长 senior high: 高中 senior high school: 高中
+>   senior management: 高级管理 senior middle school: 高中 senior official: 高级官员;资深官员 senior officer:
+>   高级职员,高级军官 senior vice president: 高级副总裁 senior manager: 高级管理人员,高级经理 senior staff: 高级职员;高级人员
+>   senior executive: 高级主管;高级执行官 senior school: 大龄儿童学校(学生为英国的11岁以上儿童) senior citizen: 老年人
+>   senior year: 大四;高三 senior member: 高级会员;资深成员;资深会员 senior economist: 高级经济师 senior student:
+>   大四学生;高年级学生 senior high school student: 高中生 senior director: 资深总监 senior editor:
+>   高级编辑,资深编辑<br/>
+>   (Senior) 西尼尔 (人名)
+> - senior citizen: [N-Count] a `senior citizen` is an older person who has retired or receives an old age pension.
+>   (已退休或领取养老金的)老年人,长者<br/>
+>   senior citizen activity center: 老年活动中心 senior citizen care center: 托老所 senior citizen education: 高龄教育
+>   the senior citizen association: 老年协会 senior citizen housing: 老年人住宅
+> - senior high school/senior high: a `senior high school` or a `senior high` is a school for students between the ages
+>   of 14 or 15 and 17 or 18. 高中<br/>
+>   National Hsinchu senior high school: 国立新竹高级中学 Shenzhen senior high school: 深圳市高级中学
+> - senior moment: [N-Count] if an elderly person forgets something or makes a mistake and you refer to this as a `senior
+>   moment`, you mean that the person forgot the thing or made the mistake because they are old and their mental
+>   abilities are declining. 老年失忆症 [mainly US, informal]
+> - seniority: [N-Uncounted] a person's `seniority` in an organization is the importance and power that they have
+>   compared with others, or the fact that they have worked there for a long time. 资历;地位;级别<br/>
+>   seniority pay: 资历工资 seniority system: 年资制度;年功序列 seniority list: 年资表 promotion by seniority:
+>   选拔年资进级;依据资历提升 beginning seniority date: 年资起计
+> - municipal: [Adjective] `municipal` means associated with or belonging to a city or town that has its own local
+>   government. 城市的;市政的<br/>
+>   municipal government: 市政府 municipal engineering: 市政工程 municipal facilities: 市政设施 municipal waste: 城市垃圾
+>   municipal refuse: 城市垃圾 municipal works: 市政工程 municipal court: 市法院 municipal house: 市政大楼 municipal
+>   bond: 市政债券;地方债券 Kyoto municipal subway: 京都市营地下铁 library municipal: 市图书馆;市藏书楼 Kyoto
+>   municipal museum of art: 京都市美术馆 Nagoya municipal subway: 名古屋市营地下铁;名古屋地铁 municipal bond fund:
+>   市政债券基金 municipal bond index: 美国地方债券指数 municipal bond futures: 市政债券期货合约 municipal bond
+>   market: 市政债券市场 national municipal bond-short-term funds: 短期国家市政债券基金 municipal bond bank: 市政债券银行
+>   municipal bond issue: 发行市政债券 municipal bond insurance: 市政债券保险
 
 ## Reference
 
